@@ -13,7 +13,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.davide-cync.truesheet-repro-686"
     },
     "android": {
       "adaptiveIcon": {
